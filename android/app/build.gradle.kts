@@ -41,7 +41,7 @@ dependencies {
 // Package the repository changelog for offline reading in the About screen.
 val newsAssets = layout.buildDirectory.dir("generated/newsAssets")
 val copyChangelog by tasks.registering(Sync::class) {
-    from(rootProject.file("../CHANGELOG.md"))
+    from(rootProject.file("CHANGELOG.md"))
     into(newsAssets)
 }
 android.sourceSets.getByName("main").assets.srcDir(newsAssets)
