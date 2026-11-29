@@ -1,0 +1,12 @@
+.gradle/
+.kotlin/
+**/build/
+local.properties
+*.jks
+*.keystore
+.idea/
+*.p12
+*.pfx
+*.pk8
+release-passphrase
+key.properties

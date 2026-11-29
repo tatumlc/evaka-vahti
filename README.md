@@ -1,16 +1,22 @@
-Author: Tatu Satoniitty
-Contact: tatu.satoniitty@gmail.com
-
 # eVaka-vahti
 
-Epävirallinen Android/Termux-pohjainen seuranta omalle lapselle eVakan hoitoaikojen muutoksista ja kirjatuista saapumisista/lähdöistä sekä uusista eVaka-viesteistä.
+eVakan hoitoaikavarausten sekä
+saapumis- ja lähtömerkintöjen seuranta.
 
-**Aloita:** lue `ASENNUS-JA-KAYTTOONOTTO.md` ja aja `bash ~/evaka-vahti/asenna.sh`.
+## Android – pääversio
 
-Kolmas tarkistus `./aja.sh viestit` ilmoittaa uusista vastaanotetuista viesteistä (ei viestin sisältöä).
+**Uusin versio: 0.1.6-test**
 
-eVaka-vahdin lähdekoodit ovat kansiossa `src/evaka_vahti/`. Paketti sisältää vain eVaka-vahdin oman ohjelmakoodin ja sen käyttöönottoon tarvittavat tiedostot.
+Android-sovelluksen lähdekoodi: `android/`
 
-Käyttäjän tunnuksia, henkilötietoja, lokia tai aiempia seurantatiloja ei sisälly tähän jakelupakettiin.
+[Lataa Android 0.1.6-test](https://github.com/tatumlc/evaka-vahti/releases/tag/v0.4.2-test)
 
-Viestivahdin ilmoituksissa näkyvät nyt lähettäjä ja otsikko; vastaukset omiin viesteihin korostetaan.
+## Python/Termux
+
+**Versio: 0.2.1-test**
+
+Lähdekoodi ja asennusohjeet: `termux/`
+
+[Lataa Python/Termux 0.2.1-test](https://github.com/tatumlc/evaka-vahti/releases/tag/v0.2.1-test)
+
+Molempia versioita voidaan kehittää itsenäisesti.
